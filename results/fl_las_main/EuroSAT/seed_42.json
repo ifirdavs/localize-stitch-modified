@@ -1,0 +1,387 @@
+{
+  "config": {
+    "dataset": "EuroSAT",
+    "backbone": "vit_small_patch16_224",
+    "num_clients": 5,
+    "alpha": 0.1,
+    "batch_size": 64,
+    "rounds": 15,
+    "central_epochs": 15,
+    "split_sizes": [
+      21627,
+      2673,
+      2700
+    ],
+    "dtd_partition": null,
+    "preprocess": "Compose(\n    Resize(size=(224, 224), interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=(0.5, 0.5, 0.5), std=(0.5, 0.5, 0.5))\n)",
+    "fedadam": [
+      0.01,
+      0.9,
+      0.99,
+      0.001
+    ],
+    "data_split_seed": 42
+  },
+  "results": [
+    {
+      "Round": 1,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.6011971567527123,
+      "Seed": 42
+    },
+    {
+      "Round": 2,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.8219229330340442,
+      "Seed": 42
+    },
+    {
+      "Round": 3,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.7792742237186682,
+      "Seed": 42
+    },
+    {
+      "Round": 4,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.8709315375982043,
+      "Seed": 42
+    },
+    {
+      "Round": 5,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.8189300411522634,
+      "Seed": 42
+    },
+    {
+      "Round": 6,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.8829031051253273,
+      "Seed": 42
+    },
+    {
+      "Round": 7,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.8686868686868687,
+      "Seed": 42
+    },
+    {
+      "Round": 8,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.9319117096894874,
+      "Seed": 42
+    },
+    {
+      "Round": 9,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.873924429479985,
+      "Seed": 42
+    },
+    {
+      "Round": 10,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.934156378600823,
+      "Seed": 42
+    },
+    {
+      "Round": 11,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.8866442199775533,
+      "Seed": 42
+    },
+    {
+      "Round": 12,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.9465020576131687,
+      "Seed": 42
+    },
+    {
+      "Round": 13,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.9012345679012346,
+      "Seed": 42
+    },
+    {
+      "Round": 14,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.9289188178077067,
+      "Seed": 42
+    },
+    {
+      "Round": 15,
+      "Method": "Adaptive FedLaS",
+      "Accuracy": 0.9229330340441452,
+      "Seed": 42
+    },
+    {
+      "Round": 1,
+      "Method": "FedAvg",
+      "Accuracy": 0.622895622895623,
+      "Seed": 42
+    },
+    {
+      "Round": 2,
+      "Method": "FedAvg",
+      "Accuracy": 0.9311634867190423,
+      "Seed": 42
+    },
+    {
+      "Round": 3,
+      "Method": "FedAvg",
+      "Accuracy": 0.9075944631500187,
+      "Seed": 42
+    },
+    {
+      "Round": 4,
+      "Method": "FedAvg",
+      "Accuracy": 0.9494949494949495,
+      "Seed": 42
+    },
+    {
+      "Round": 5,
+      "Method": "FedAvg",
+      "Accuracy": 0.8208005985783764,
+      "Seed": 42
+    },
+    {
+      "Round": 6,
+      "Method": "FedAvg",
+      "Accuracy": 0.8851477740366629,
+      "Seed": 42
+    },
+    {
+      "Round": 7,
+      "Method": "FedAvg",
+      "Accuracy": 0.813692480359147,
+      "Seed": 42
+    },
+    {
+      "Round": 8,
+      "Method": "FedAvg",
+      "Accuracy": 0.9244294799850356,
+      "Seed": 42
+    },
+    {
+      "Round": 9,
+      "Method": "FedAvg",
+      "Accuracy": 0.9408903853348298,
+      "Seed": 42
+    },
+    {
+      "Round": 10,
+      "Method": "FedAvg",
+      "Accuracy": 0.9289188178077067,
+      "Seed": 42
+    },
+    {
+      "Round": 11,
+      "Method": "FedAvg",
+      "Accuracy": 0.9644594089038534,
+      "Seed": 42
+    },
+    {
+      "Round": 12,
+      "Method": "FedAvg",
+      "Accuracy": 0.8664421997755332,
+      "Seed": 42
+    },
+    {
+      "Round": 13,
+      "Method": "FedAvg",
+      "Accuracy": 0.9199401421623644,
+      "Seed": 42
+    },
+    {
+      "Round": 14,
+      "Method": "FedAvg",
+      "Accuracy": 0.8443696221474,
+      "Seed": 42
+    },
+    {
+      "Round": 15,
+      "Method": "FedAvg",
+      "Accuracy": 0.9349046015712682,
+      "Seed": 42
+    },
+    {
+      "Round": 1,
+      "Method": "FedAdam",
+      "Accuracy": 0.5910961466517022,
+      "Seed": 42
+    },
+    {
+      "Round": 2,
+      "Method": "FedAdam",
+      "Accuracy": 0.873924429479985,
+      "Seed": 42
+    },
+    {
+      "Round": 3,
+      "Method": "FedAdam",
+      "Accuracy": 0.8959970071081182,
+      "Seed": 42
+    },
+    {
+      "Round": 4,
+      "Method": "FedAdam",
+      "Accuracy": 0.9060980172091283,
+      "Seed": 42
+    },
+    {
+      "Round": 5,
+      "Method": "FedAdam",
+      "Accuracy": 0.9498690609801721,
+      "Seed": 42
+    },
+    {
+      "Round": 6,
+      "Method": "FedAdam",
+      "Accuracy": 0.9532360643471754,
+      "Seed": 42
+    },
+    {
+      "Round": 7,
+      "Method": "FedAdam",
+      "Accuracy": 0.9599700710811822,
+      "Seed": 42
+    },
+    {
+      "Round": 8,
+      "Method": "FedAdam",
+      "Accuracy": 0.9307893752338197,
+      "Seed": 42
+    },
+    {
+      "Round": 9,
+      "Method": "FedAdam",
+      "Accuracy": 0.9644594089038534,
+      "Seed": 42
+    },
+    {
+      "Round": 10,
+      "Method": "FedAdam",
+      "Accuracy": 0.966704077815189,
+      "Seed": 42
+    },
+    {
+      "Round": 11,
+      "Method": "FedAdam",
+      "Accuracy": 0.9566030677141788,
+      "Seed": 42
+    },
+    {
+      "Round": 12,
+      "Method": "FedAdam",
+      "Accuracy": 0.9494949494949495,
+      "Seed": 42
+    },
+    {
+      "Round": 13,
+      "Method": "FedAdam",
+      "Accuracy": 0.9700710811821923,
+      "Seed": 42
+    },
+    {
+      "Round": 14,
+      "Method": "FedAdam",
+      "Accuracy": 0.9618406285072951,
+      "Seed": 42
+    },
+    {
+      "Round": 15,
+      "Method": "FedAdam",
+      "Accuracy": 0.9528619528619529,
+      "Seed": 42
+    },
+    {
+      "Round": 1,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 2,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 3,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 4,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 5,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 6,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 7,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 8,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 9,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 10,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 11,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 12,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 13,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 14,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    },
+    {
+      "Round": 15,
+      "Method": "Centralized baseline",
+      "Accuracy": 0.9637111859334082,
+      "Seed": 42
+    }
+  ]
+}
